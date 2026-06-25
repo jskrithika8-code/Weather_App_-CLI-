@@ -1,9 +1,13 @@
 # Weather_App_-CLI-
 
 Intern ID: CITS5313
+
 Full Name: J.S.KRITHIKA
+
 No. of Weeks: 4 Weeks
+
 Project Name: Weather CLI Application
+
 Project Scope: Develop a Python-based command-line weather application that provides real-time weather information, hourly forecasts, and 7-day forecasts for cities worldwide. The application automatically retrieves weather data using Open-Meteo APIs, displays temperature, humidity, wind, pressure, and UV index information, and presents results through a colorful, user-friendly terminal interface without requiring an API key.
 
 
